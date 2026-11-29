@@ -22,10 +22,6 @@
         "vscode": "^1.75.0",
         "node": "^24.2.0"
     },
-    "volta": {
-        "node": "24.2.0",
-        "npm": "11.5.2"
-    },
     "keywords": [
         "kill",
         "yank",
