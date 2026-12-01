@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased]
 
+- Security: Updated dev dependencies for open Dependabot advisories (`brace-expansion`, `fast-uri`, `js-yaml`, `browserslist`, `baseline-browser-mapping`, `@humanfs/node`, `serialize-javascript`) and removed the unused `glob` dev dependency. 4 moderate `npm audit` advisories remain in `glob`/`minimatch` pulled in by `mocha` and `@vscode/test-cli`, which have no patched release in those lines. No runtime behavior changes.
+
 ### 1.0.1 - 2026-07-17
 
 - Security: Updated dependencies to resolve all outstanding Dependabot/`npm audit` advisories (0 remaining), including fixes for `serialize-javascript` (RCE/DoS), `fast-uri` (host confusion, path traversal), `flatted` (prototype pollution), `minimatch` (ReDoS), `js-yaml`, `picomatch`, `diff`, `ajv`, and `brace-expansion`. Development-only dependencies; no runtime behavior changes.
